@@ -6,5 +6,11 @@ dist/
 wheels/
 *.egg-info
 
+# Data
+*.mp4
+*.mkv
+*.mov
+data/
+
 # Virtual environments
 .venv
